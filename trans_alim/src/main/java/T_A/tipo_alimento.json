@@ -1,0 +1,24 @@
+"tipo_alimento": 
+[
+    {
+      "id_tipo_alimento": 1,
+      "nombre": "Lácteos",
+      "descripcion": "Leche, quesos y yogures",
+      "es_delicado": true,
+      "requiere_refrigeracion": true
+    },
+    {
+      "id_tipo_alimento": 2,
+      "nombre": "Carnes",
+      "descripcion": "Cortes frescos de res y pollo",
+      "es_delicado": true,
+      "requiere_refrigeracion": true
+    },
+    {
+      "id_tipo_alimento": 3,
+      "nombre": "Frutas",
+      "descripcion": "Frutas frescas de temporada",
+      "es_delicado": true,
+      "requiere_refrigeracion": false
+    },
+]
