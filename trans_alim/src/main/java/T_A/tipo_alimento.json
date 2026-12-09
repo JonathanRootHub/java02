@@ -1,24 +1,34 @@
-"tipo_alimento": 
-[
+{
+  "alimentos": [
     {
-      "id_tipo_alimento": 1,
-      "nombre": "Lácteos",
-      "descripcion": "Leche, quesos y yogures",
-      "es_delicado": true,
-      "requiere_refrigeracion": true
+      "codigo": "ALM-001",
+      "nombre": "Leche Entera Pasteurizada",
+      "categoria": "Lacteos",
+      "precio": 1.15,
+      "unidad_medida": "Litro",
+      "stock_disponible": 500,
+      "requiere_refrigeracion": true,
+      "proveedor": "Lacteos del Valle S.A."
     },
     {
-      "id_tipo_alimento": 2,
-      "nombre": "Carnes",
-      "descripcion": "Cortes frescos de res y pollo",
-      "es_delicado": true,
-      "requiere_refrigeracion": true
+      "codigo": "ALM-002",
+      "nombre": "Pechuga de Pollo Fresca",
+      "categoria": "Carnes",
+      "precio": 3.40,
+      "unidad_medida": "Kilogramo",
+      "stock_disponible": 320,
+      "requiere_refrigeracion": true,
+      "proveedor": "Avicola Nacional"
     },
     {
-      "id_tipo_alimento": 3,
-      "nombre": "Frutas",
-      "descripcion": "Frutas frescas de temporada",
-      "es_delicado": true,
-      "requiere_refrigeracion": false
-    },
-]
+      "codigo": "ALM-003",
+      "nombre": "Manzana Roja",
+      "categoria": "Frutas",
+      "precio": 1.80,
+      "unidad_medida": "Kilogramo",
+      "stock_disponible": 850,
+      "requiere_refrigeracion": false,
+      "proveedor": "Agricola Sierra Verde"
+    }
+  ]
+}
