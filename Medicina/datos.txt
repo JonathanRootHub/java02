@@ -1,0 +1,4 @@
+PC23;Paracetamol Forte;4;0.15;BAYER
+AC22;Acetaminofen;3;0.08;MK
+AS15;Aspirina;2;0.08;ADVANCED
+
