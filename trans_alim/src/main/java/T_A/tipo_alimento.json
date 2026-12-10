@@ -29,6 +29,76 @@
       "stock_disponible": 850,
       "requiere_refrigeracion": false,
       "proveedor": "Agricola Sierra Verde"
+    },
+    {
+      "codigo": "ALM-004",
+      "nombre": "Arroz Blanco Grano Largo",
+      "categoria": "Granos",
+      "precio": 1.25,
+      "unidad_medida": "Kilogramo",
+      "stock_disponible": 1200,
+      "requiere_refrigeracion": false,
+      "proveedor": "Molinos del Litoral"
+    },
+    {
+      "codigo": "ALM-005",
+      "nombre": "Filete de Tilapia",
+      "categoria": "Pescados y Mariscos",
+      "precio": 4.90,
+      "unidad_medida": "Kilogramo",
+      "stock_disponible": 180,
+      "requiere_refrigeracion": true,
+      "proveedor": "Pesquera del Pacifico"
+    },
+    {
+      "codigo": "ALM-006",
+      "nombre": "Zanahoria Fresca",
+      "categoria": "Verduras",
+      "precio": 0.75,
+      "unidad_medida": "Kilogramo",
+      "stock_disponible": 640,
+      "requiere_refrigeracion": false,
+      "proveedor": "Hortalizas Andinas"
+    },
+    {
+      "codigo": "ALM-007",
+      "nombre": "Queso Fresco de Mesa",
+      "categoria": "Lacteos",
+      "precio": 2.60,
+      "unidad_medida": "Unidad",
+      "stock_disponible": 250,
+      "requiere_refrigeracion": true,
+      "proveedor": "Lacteos del Valle S.A."
+    },
+    {
+      "codigo": "ALM-008",
+      "nombre": "Aceite Vegetal de Girasol",
+      "categoria": "Aceites y Grasas",
+      "precio": 2.35,
+      "unidad_medida": "Litro",
+      "stock_disponible": 410,
+      "requiere_refrigeracion": false,
+      "proveedor": "Industrias Oleaginosas"
+    },
+    {
+      "codigo": "ALM-009",
+      "nombre": "Huevo de Gallina Mediano",
+      "categoria": "Ovoproductos",
+      "precio": 3.80,
+      "unidad_medida": "Cubeta",
+      "stock_disponible": 300,
+      "requiere_refrigeracion": false,
+      "proveedor": "Granja Avicola El Sol"
+    },
+    {
+      "codigo": "ALM-010",
+      "nombre": "Yogurt Natural Bebible",
+      "categoria": "Lacteos",
+      "precio": 1.95,
+      "unidad_medida": "Litro",
+      "stock_disponible": 215,
+      "requiere_refrigeracion": true,
+      "proveedor": "Lacteos del Valle S.A."
     }
   ]
 }
