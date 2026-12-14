@@ -1,1 +1,6 @@
-T_A\App.class
+Med\presentacion\MedicinaConsola.class
+Med\dominio\Medicina.class
+Med\presentacion\MedicinaHTML.class
+Med\infraestructura\MedicinaRepositorioJSON.class
+Med\Main.class
+Med\infraestructura\MedicinaRepositorioTXT.class
