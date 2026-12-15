@@ -1,6 +1,9 @@
-C:\Proyecto\java02\Med\dominio\Medicina.java
-C:\Proyecto\java02\Med\infraestructura\MedicinaRepositorioJSON.java
-C:\Proyecto\java02\Med\infraestructura\MedicinaRepositorioTXT.java
-C:\Proyecto\java02\Med\Main.java
-C:\Proyecto\java02\Med\presentacion\MedicinaConsola.java
-C:\Proyecto\java02\Med\presentacion\MedicinaHTML.java
+C:\progs\java02\Med\aplicacion\MedicinaRepositorioFactory.java
+C:\progs\java02\Med\dominio\configuracion.java
+C:\progs\java02\Med\dominio\Medicina.java
+C:\progs\java02\Med\infraestructura\MedicinaRepositorio.java
+C:\progs\java02\Med\infraestructura\MedicinaRepositorioJSON.java
+C:\progs\java02\Med\infraestructura\MedicinaRepositorioTXT.java
+C:\progs\java02\Med\Main.java
+C:\progs\java02\Med\presentacion\MedicinaConsola.java
+C:\progs\java02\Med\presentacion\MedicinaSalida.java

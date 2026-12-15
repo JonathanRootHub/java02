@@ -1,0 +1,8 @@
+[
+{ "tipoArchivo":"JSON",
+"nombreArchivo": "datos.json",
+"tipoSalida":"html",
+"nombreArchivoHTML":"lista.html",
+"nombrePlantillaHTML":"plantillaHTML.txtx"
+}
+]

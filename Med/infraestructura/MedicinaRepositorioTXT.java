@@ -1,13 +1,15 @@
 package Med.infraestructura;
 
 import Med.dominio.Medicina;
-
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
 import java.util.List;
 
-public class MedicinaRepositorioTXT {
+import Med.infraestructura.MedicinaRepositorio;
+
+
+public class MedicinaRepositorioTXT implements MedicinaRepositorio{
     // ATRIBUTOS
     private String nombreArchivo;
 
@@ -17,6 +19,7 @@ public class MedicinaRepositorioTXT {
     }
 
     // METODOS
+	@Override
     public List<Medicina> getAll() {
         try {
             List<String> datos = Files.readAllLines(Path.of(nombreArchivo));
