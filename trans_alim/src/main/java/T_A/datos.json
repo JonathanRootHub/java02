@@ -1,0 +1,102 @@
+[
+  {
+    "codigo": "ALM-001",
+    "nombre": "Leche pasteurizada entera",
+    "categoria": "Lácteos",
+    "unidadMedida": "Litro",
+    "proveedor": "Lácteos Andinos",
+    "precio": 1.15,
+    "stockDisponible": 320,
+    "requiereRefrigeracion": true
+  },
+  {
+    "codigo": "ALM-002",
+    "nombre": "Queso fresco artesanal",
+    "categoria": "Lácteos",
+    "unidadMedida": "Kilogramo",
+    "proveedor": "Lácteos Andinos",
+    "precio": 5.40,
+    "stockDisponible": 95,
+    "requiereRefrigeracion": true
+  },
+  {
+    "codigo": "ALM-003",
+    "nombre": "Pechuga de pollo refrigerada",
+    "categoria": "Cárnicos",
+    "unidadMedida": "Kilogramo",
+    "proveedor": "Avícola del Valle",
+    "precio": 4.25,
+    "stockDisponible": 180,
+    "requiereRefrigeracion": true
+  },
+  {
+    "codigo": "ALM-004",
+    "nombre": "Carne de res molida",
+    "categoria": "Cárnicos",
+    "unidadMedida": "Kilogramo",
+    "proveedor": "Frigorífico Sierra",
+    "precio": 6.80,
+    "stockDisponible": 110,
+    "requiereRefrigeracion": true
+  },
+  {
+    "codigo": "ALM-005",
+    "nombre": "Filete de tilapia fresca",
+    "categoria": "Pescados y mariscos",
+    "unidadMedida": "Kilogramo",
+    "proveedor": "Pesquera Pacífico",
+    "precio": 5.90,
+    "stockDisponible": 140,
+    "requiereRefrigeracion": true
+  },
+  {
+    "codigo": "ALM-006",
+    "nombre": "Arroz blanco de grano largo",
+    "categoria": "Granos y cereales",
+    "unidadMedida": "Quintal",
+    "proveedor": "AgroSur",
+    "precio": 42.00,
+    "stockDisponible": 75,
+    "requiereRefrigeracion": false
+  },
+  {
+    "codigo": "ALM-007",
+    "nombre": "Fréjol rojo seco",
+    "categoria": "Granos y cereales",
+    "unidadMedida": "Quintal",
+    "proveedor": "AgroSur",
+    "precio": 68.50,
+    "stockDisponible": 45,
+    "requiereRefrigeracion": false
+  },
+  {
+    "codigo": "ALM-008",
+    "nombre": "Aceite vegetal refinado",
+    "categoria": "Aceites y grasas",
+    "unidadMedida": "Bidón 20L",
+    "proveedor": "Oleícolas del Norte",
+    "precio": 28.00,
+    "stockDisponible": 60,
+    "requiereRefrigeracion": false
+  },
+  {
+    "codigo": "ALM-009",
+    "nombre": "Azúcar blanca refinada",
+    "categoria": "Abarrotes",
+    "unidadMedida": "Quintal",
+    "proveedor": "Ingenio San Carlos",
+    "precio": 39.20,
+    "stockDisponible": 90,
+    "requiereRefrigeracion": false
+  },
+  {
+    "codigo": "ALM-010",
+    "nombre": "Pulpa de mora congelada",
+    "categoria": "Frutas procesadas",
+    "unidadMedida": "Kilogramo",
+    "proveedor": "Frutas del Trópico",
+    "precio": 3.60,
+    "stockDisponible": 210,
+    "requiereRefrigeracion": true
+  }
+]

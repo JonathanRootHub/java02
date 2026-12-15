@@ -1,0 +1,10 @@
+ALM-001;Leche pasteurizada entera;Lácteos;Litro;Lácteos Andinos;1.15;320;true
+ALM-002;Queso fresco artesanal;Lácteos;Kilogramo;Lácteos Andinos;5.40;95;true
+ALM-003;Pechuga de pollo refrigerada;Cárnicos;Kilogramo;Avícola del Valle;4.25;180;true
+ALM-004;Carne de res molida;Cárnicos;Kilogramo;Frigorífico Sierra;6.80;110;true
+ALM-005;Filete de tilapia fresca;Pescados y mariscos;Kilogramo;Pesquera Pacífico;5.90;140;true
+ALM-006;Arroz blanco de grano largo;Granos y cereales;Quintal;AgroSur;42.00;75;false
+ALM-007;Fréjol rojo seco;Granos y cereales;Quintal;AgroSur;68.50;45;false
+ALM-008;Aceite vegetal refinado;Aceites y grasas;Bidón 20L;Oleícolas del Norte;28.00;60;false
+ALM-009;Azúcar blanca refinada;Abarrotes;Quintal;Ingenio San Carlos;39.20;90;false
+ALM-010;Pulpa de mora congelada;Frutas procesadas;Kilogramo;Frutas del Trópico;3.60;210;true

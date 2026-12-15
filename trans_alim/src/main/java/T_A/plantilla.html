@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipos de Alimentos</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7f5;
+      color: #1f2937;
+      margin: 0;
+      padding: 32px 16px;
+    }
+    .contenedor {
+      max-width: 1150px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      padding: 28px;
+    }
+    .encabezado {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 0;
+      font-size: 24px;
+      color: #14532d;
+    }
+    .subtitulo {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: #6b7280;
+    }
+    .resumen {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tarjeta {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      min-width: 120px;
+    }
+    .tarjeta span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #166534;
+      font-weight: 700;
+    }
+    .tarjeta strong {
+      font-size: 18px;
+      color: #14532d;
+    }
+    .tabla-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th {
+      background: #166534;
+      color: #ffffff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #e5e7eb;
+      vertical-align: middle;
+    }
+    tbody tr:nth-child(even) {
+      background: #f9fafb;
+    }
+    tbody tr:hover {
+      background: #ecfdf5;
+    }
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-si {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+    .badge-no {
+      background: #f3f4f6;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <div class="encabezado">
+      <div>
+        <h2>Listado de Tipos de Alimentos</h2>
+        <p class="subtitulo">Reporte generado desde trans_alim</p>
+      </div>
+      <div class="resumen">
+        <div class="tarjeta"><span>Registros</span><strong>{{TOTAL_REGISTROS}}</strong></div>
+        <div class="tarjeta"><span>Stock total</span><strong>{{STOCK_TOTAL}}</strong></div>
+        <div class="tarjeta"><span>Refrigeración</span><strong>{{CON_REFRIGERACION}}</strong></div>
+      </div>
+    </div>
+    <div class="tabla-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Código</th>
+            <th>Nombre</th>
+            <th>Categoría</th>
+            <th>Unidad</th>
+            <th>Proveedor</th>
+            <th class="num">Precio</th>
+            <th class="num">Stock</th>
+            <th>Refrigeración</th>
+          </tr>
+        </thead>
+        <tbody>
+          {{FILAS_TABLA}}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

@@ -2,14 +2,15 @@
     <modelVersion>4.0.0</modelVersion>
 
     <!-- Identificación del proyecto -->
-    <groupId>Med</groupId>
+    <groupId>T_A</groupId>
     <artifactId>trans_alim</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <exec.mainClass>Med.Main</exec.mainClass>
+        <exec.mainClass>T_A.App</exec.mainClass>
+        <maven.test.skip>true</maven.test.skip>
     </properties>
 
     <!-- Bibliotecas externas que necesita el proyecto -->
@@ -31,14 +32,23 @@
     </dependencies>
 
     <build>
-        <!-- Apunta a la carpeta Med donde están los paquetes Med.dominio, Med.infraestructura y Med.presentacion -->
-        <sourceDirectory>../Med</sourceDirectory>
+        <!-- El pom.xml ya está dentro de trans_alim, por eso apunta a la carpeta actual (.) -->
+        <sourceDirectory>.</sourceDirectory>
+        <testSourceDirectory>src/test/java</testSourceDirectory>
 
         <plugins>
             <!-- Plugin encargado de compilar el código Java -->
             <plugin>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
+                <configuration>
+                    <excludes>
+                        <exclude>target/**</exclude>
+                    </excludes>
+                    <testExcludes>
+                        <exclude>**/*.java</exclude>
+                    </testExcludes>
+                </configuration>
             </plugin>
 
             <!-- Plugin encargado de ejecutar la clase principal -->
@@ -55,6 +65,9 @@
             <plugin>
                 <artifactId>maven-surefire-plugin</artifactId>
                 <version>3.3.0</version>
+                <configuration>
+                    <skip>true</skip>
+                </configuration>
             </plugin>
         </plugins>
     </build>

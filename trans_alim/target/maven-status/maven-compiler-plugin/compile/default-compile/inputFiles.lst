@@ -1,6 +1,10 @@
-C:\Proyecto\java02\Med\dominio\Medicina.java
-C:\Proyecto\java02\Med\infraestructura\MedicinaRepositorioJSON.java
-C:\Proyecto\java02\Med\infraestructura\MedicinaRepositorioTXT.java
-C:\Proyecto\java02\Med\Main.java
-C:\Proyecto\java02\Med\presentacion\MedicinaConsola.java
-C:\Proyecto\java02\Med\presentacion\MedicinaHTML.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\aplicacion\ConfiguracionFactory.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\aplicacion\TipoAlimentoRepositorioFactory.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\App.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\dominio\Configuracion.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\dominio\TipoAlimento.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\infraestructura\TipoAlimentoRepositorio.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\infraestructura\TipoAlimentoRepositorioJSON.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\infraestructura\TipoAlimentoRepositorioTXT.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\presentacion\TipoAlimentoConsola.java
+C:\Proyecto\java02\trans_alim\src\main\java\T_A\presentacion\TipoAlimentoSalida.java

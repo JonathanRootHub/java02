@@ -1,25 +1,25 @@
 package Med.infraestructura;
 
 import Med.dominio.Medicina;
-
 import java.util.List;
 import java.util.ArrayList;
-
 import java.nio.file.Path;
 import java.nio.file.Files;
-
 import com.google.gson.*;
+import Med.infraestructura.MedicinaRepositorio;
 
-public class MedicinaRepositorioJSON {
+public class MedicinaRepositorioJSON implements MedicinaRepositorio{
 	//atributos
 	private String nombreArchivo;
 
 	//constructor
-	public MedicinaRepositorioJSON(String nombreArchivo) {
+	public MedicinaRepositorioJSON (String nombreArchivo) {
 		this.nombreArchivo = nombreArchivo;
 	}
 
 	//metodos
+	@Override
+
 	public List<Medicina> getAll() {
 		try {
 			String contenido = Files.readString(Path.of(nombreArchivo));
