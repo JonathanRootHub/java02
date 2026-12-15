@@ -1,22 +1,28 @@
-package Med.presentacion;
+package T_A.presentacion;
 
-import Med.dominio.Medicina;
+import T_A.dominio.TipoAlimento;
 import java.util.List;
 
-public class MedicinaConsola {
+public class TipoAlimentoConsola {
 
     // ATRIBUTOS
 
     // CONSTRUCTOR
+    public TipoAlimentoConsola() {
+    }
 
     // METODOS
-    public void show(List<Medicina> lista) {
+    public void show(List<TipoAlimento> lista) {
         int contador = 0;
-        for (Medicina medicina : lista) {
+        for (TipoAlimento alimento : lista) {
             contador++;
-            System.out.println(contador + ": - " + medicina.getCodigo() + " | " + medicina.getNombre()
-                    + " : " + medicina.getCantidad() + " : " + medicina.getPrecio()
-                    + " : " + medicina.getLaboratorio());
+            System.out.println(contador + ": - " + alimento.getCodigo() + " | " + alimento.getNombre()
+                    + " : " + alimento.getCategoria()
+                    + " : " + alimento.getUnidadMedida()
+                    + " : " + alimento.getProveedor()
+                    + " : $" + alimento.getPrecio()
+                    + " : Stock " + alimento.getStockDisponible()
+                    + " : Refrigerado=" + (alimento.isRequiereRefrigeracion() ? "Sí" : "No"));
         }
     }
 }

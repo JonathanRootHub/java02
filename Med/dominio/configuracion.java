@@ -1,32 +1,46 @@
-package Med.dominio;
+package T_A.dominio;
 
-public class configuracion{
+public class Configuracion {
+    // Atributos
+    private final String tipoArchivo;
+    private final String nombreArchivo;
+    private final String tipoSalida;
+    private final String nombreArchivoHTML;
+    private final String nombrePlantillaHTML;
 
-	//atributo
-private String tipoArchivo;
-private String nombreArchivo;
-private String tipoSalida;
-private String nombreArchivoHTML;
-private String nombrePlantillaHTML;
-	//constructor
-public configuracion(
-String tipoArchivo,
-String nombreArchivo,
-String tipoSalida,
-String nombreArchivoHTML,
-String nombrePlantillaHTML
-)
-{
-this.tipoArchivo = tipoArchivo;
-this.nombreArchivo = nombreArchivo;
-this.tipoSalida =;
-this.nombreArchivoHTML = nombreArchivoHTML;
-this.nombrePlantillaHTML = nombrePlantillaHTML;
-}
-//Metodo getters
-public String getTipoArchivo()		{ return tipoArchivo;}
-public String getNombreArchivo()	{ return nombreArchivo;}
-public String tipoSalida()		{ return tipoSalida;}
-public String nombreArchivoHTML()	{ return nombreArchivoHTML;}
-public String nombrePlantillaHTML()	{ return nombrePlantillaHTML;}
+    // Constructor
+    public Configuracion(
+            String tipoArchivo,
+            String nombreArchivo,
+            String tipoSalida,
+            String nombreArchivoHTML,
+            String nombrePlantillaHTML
+    ) {
+        this.tipoArchivo = Validador.textoNoVacio(tipoArchivo, "Configuracion.tipoArchivo");
+        this.nombreArchivo = Validador.textoNoVacio(nombreArchivo, "Configuracion.nombreArchivo");
+        this.tipoSalida = Validador.textoNoVacio(tipoSalida, "Configuracion.tipoSalida");
+        this.nombreArchivoHTML = Validador.textoNoVacio(nombreArchivoHTML, "Configuracion.nombreArchivoHTML");
+        this.nombrePlantillaHTML = Validador.textoNoVacio(nombrePlantillaHTML, "Configuracion.nombrePlantillaHTML");
+    }
+
+    // Métodos getters
+    public String getTipoArchivo() {
+        return tipoArchivo;
+    }
+
+    public String getNombreArchivo() {
+        return nombreArchivo;
+    }
+
+    public String getTipoSalida() {
+        return tipoSalida;
+    }
+
+    public String getNombreArchivoHTML() {
+        return nombreArchivoHTML;
+    }
+
+    public String getNombrePlantillaHTML() {
+        return nombrePlantillaHTML;
+    }
 }
