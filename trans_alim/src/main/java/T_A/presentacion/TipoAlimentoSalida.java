@@ -67,6 +67,9 @@ public class TipoAlimentoSalida {
             throw new RuntimeException("Error al generar el HTML desde la plantilla", e);
         }
     }
+public void show(List<TipoAlimento> lista) {
+        generar(lista, "alimentos.html");
+    }
 
     private String escaparHtml(String valor) {
         if (valor == null) {

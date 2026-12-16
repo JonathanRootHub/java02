@@ -7,7 +7,7 @@ import T_A.aplicacion.ConfiguracionFactory;
 import T_A.aplicacion.TipoAlimentoRepositorioFactory;
 import T_A.presentacion.TipoAlimentoConsola;
 import T_A.presentacion.TipoAlimentoSalida;
-
+import T_A.aplicacion.TipoAlimentoSalidaFactory;
 import java.util.List;
 
 public class App {
@@ -19,10 +19,7 @@ public class App {
         TipoAlimentoRepositorio repo = TipoAlimentoRepositorioFactory.get(tipoArchivo, nombreArchivo);
         List<TipoAlimento> lista = repo.getAll();
 
-        TipoAlimentoConsola consola = new TipoAlimentoConsola();
-        consola.show(lista);
-
-        TipoAlimentoSalida paginaHtml = new TipoAlimentoSalida();
-        paginaHtml.generar(lista, "..\\trans_alim\\alimentos.html");
+        TipoAlimentoSalida salida = TipoAlimentoSalidaFactory.get(config.getTipoSalida());
+	salida.show(lista);
     }
 }

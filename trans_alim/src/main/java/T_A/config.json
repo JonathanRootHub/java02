@@ -1,8 +1,8 @@
 [
   {
-    "tipoArchivo": "JSON",
-    "nombreArchivo": "datos.json",
-    "tipoSalida": "HTML",
+    "tipoArchivo": "TXT",
+    "nombreArchivo": "datos.txt",
+    "tipoSalida": "Ventana",
     "nombreArchivoHTML": "alimentos.html",
     "nombrePlantillaHTML": "plantilla.html"
   }

@@ -6,5 +6,7 @@ T_A\App.class
 T_A\presentacion\TipoAlimentoSalida.class
 T_A\infraestructura\TipoAlimentoRepositorio.class
 T_A\presentacion\TipoAlimentoConsola.class
+T_A\aplicacion\TipoAlimentoSalidaFactory.class
 T_A\dominio\TipoAlimento.class
 T_A\infraestructura\TipoAlimentoRepositorioJSON.class
+T_A\presentacion\TipoAlimentoVentana.class
