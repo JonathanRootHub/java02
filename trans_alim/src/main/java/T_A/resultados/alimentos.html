@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipos de Alimentos</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7f5;
+      color: #1f2937;
+      margin: 0;
+      padding: 32px 16px;
+    }
+    .contenedor {
+      max-width: 1150px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      padding: 28px;
+    }
+    .encabezado {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 0;
+      font-size: 24px;
+      color: #14532d;
+    }
+    .subtitulo {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: #6b7280;
+    }
+    .resumen {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tarjeta {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      min-width: 120px;
+    }
+    .tarjeta span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #166534;
+      font-weight: 700;
+    }
+    .tarjeta strong {
+      font-size: 18px;
+      color: #14532d;
+    }
+    .tabla-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th {
+      background: #166534;
+      color: #ffffff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #e5e7eb;
+      vertical-align: middle;
+    }
+    tbody tr:nth-child(even) {
+      background: #f9fafb;
+    }
+    tbody tr:hover {
+      background: #ecfdf5;
+    }
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-si {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+    .badge-no {
+      background: #f3f4f6;
+      color: #4b5563;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <div class="encabezado">
+      <div>
+        <h2>Listado de Tipos de Alimentos</h2>
+        <p class="subtitulo">Reporte generado desde trans_alim</p>
+      </div>
+      <div class="resumen">
+        <div class="tarjeta"><span>Registros</span><strong>10</strong></div>
+        <div class="tarjeta"><span>Stock total</span><strong>1325</strong></div>
+        <div class="tarjeta"><span>Refrigeración</span><strong>6</strong></div>
+      </div>
+    </div>
+    <div class="tabla-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Código</th>
+            <th>Nombre</th>
+            <th>Categoría</th>
+            <th>Unidad</th>
+            <th>Proveedor</th>
+            <th class="num">Precio</th>
+            <th class="num">Stock</th>
+            <th>Refrigeración</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>ALM-001</td><td><strong>Leche pasteurizada entera</strong></td><td>Lácteos</td><td>Litro</td><td>Lácteos Andinos</td><td class="num">$1,15</td><td class="num">320</td><td><span class="badge badge-si">Sí</span></td></tr>
+<tr><td>2</td><td>ALM-002</td><td><strong>Queso fresco artesanal</strong></td><td>Lácteos</td><td>Kilogramo</td><td>Lácteos Andinos</td><td class="num">$5,40</td><td class="num">95</td><td><span class="badge badge-si">Sí</span></td></tr>
+<tr><td>3</td><td>ALM-003</td><td><strong>Pechuga de pollo refrigerada</strong></td><td>Cárnicos</td><td>Kilogramo</td><td>Avícola del Valle</td><td class="num">$4,25</td><td class="num">180</td><td><span class="badge badge-si">Sí</span></td></tr>
+<tr><td>4</td><td>ALM-004</td><td><strong>Carne de res molida</strong></td><td>Cárnicos</td><td>Kilogramo</td><td>Frigorífico Sierra</td><td class="num">$6,80</td><td class="num">110</td><td><span class="badge badge-si">Sí</span></td></tr>
+<tr><td>5</td><td>ALM-005</td><td><strong>Filete de tilapia fresca</strong></td><td>Pescados y mariscos</td><td>Kilogramo</td><td>Pesquera Pacífico</td><td class="num">$5,90</td><td class="num">140</td><td><span class="badge badge-si">Sí</span></td></tr>
+<tr><td>6</td><td>ALM-006</td><td><strong>Arroz blanco de grano largo</strong></td><td>Granos y cereales</td><td>Quintal</td><td>AgroSur</td><td class="num">$42,00</td><td class="num">75</td><td><span class="badge badge-no">No</span></td></tr>
+<tr><td>7</td><td>ALM-007</td><td><strong>Fréjol rojo seco</strong></td><td>Granos y cereales</td><td>Quintal</td><td>AgroSur</td><td class="num">$68,50</td><td class="num">45</td><td><span class="badge badge-no">No</span></td></tr>
+<tr><td>8</td><td>ALM-008</td><td><strong>Aceite vegetal refinado</strong></td><td>Aceites y grasas</td><td>Bidón 20L</td><td>Oleícolas del Norte</td><td class="num">$28,00</td><td class="num">60</td><td><span class="badge badge-no">No</span></td></tr>
+<tr><td>9</td><td>ALM-009</td><td><strong>Azúcar blanca refinada</strong></td><td>Abarrotes</td><td>Quintal</td><td>Ingenio San Carlos</td><td class="num">$39,20</td><td class="num">90</td><td><span class="badge badge-no">No</span></td></tr>
+<tr><td>10</td><td>ALM-010</td><td><strong>Pulpa de mora congelada</strong></td><td>Frutas procesadas</td><td>Kilogramo</td><td>Frutas del Trópico</td><td class="num">$3,60</td><td class="num">210</td><td><span class="badge badge-si">Sí</span></td></tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

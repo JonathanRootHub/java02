@@ -1,9 +1,9 @@
 [
   {
-    "tipoArchivo": "TXT",
-    "nombreArchivo": "datos.txt",
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "src/main/java/T_A/datos/datos.txt",
     "tipoSalida": "Ventana",
-    "nombreArchivoHTML": "alimentos.html",
-    "nombrePlantillaHTML": "plantilla.html"
+    "nombreArchivoHTML": "src/main/java/T_A/resultados/alimentos.html",
+    "nombrePlantillaHTML": "src/main/java/T_A/recursos/plantilla.html"
   }
 ]

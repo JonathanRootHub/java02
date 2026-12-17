@@ -21,5 +21,10 @@ public class App {
 
         TipoAlimentoSalida salida = TipoAlimentoSalidaFactory.get(config.getTipoSalida());
 	salida.show(lista);
+
+	TipoAlimentoConsola consola = new TipoAlimentoConsola();
+        consola.show(lista);
+
+        
     }
 }

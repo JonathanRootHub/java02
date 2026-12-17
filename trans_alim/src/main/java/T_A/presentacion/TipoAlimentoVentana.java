@@ -1,9 +1,10 @@
 package T_A.presentacion;
 
 import T_A.dominio.TipoAlimento;
+import java.awt.BorderLayout;
 import java.util.List;
 import javax.swing.*;
-import javax.swing.table.DefaultTableModel;
+
 
 public class TipoAlimentoVentana extends TipoAlimentoSalida {
 
@@ -27,47 +28,19 @@ public class TipoAlimentoVentana extends TipoAlimentoSalida {
 
     private void dibujar(List<TipoAlimento> lista) {
         JFrame ventana = new JFrame(titulo);
+        // Configurar la geometria de la ventana
         ventana.setSize(largo, alto);
         ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         ventana.setLocationRelativeTo(null);
+        ventana.setLayout(new BorderLayout(5, 5));
 
-	//configuracion de tabla
-	String[] columnas = {"Código","Nombre","Categoría","Unidad","Proveedor","Precio","Stock","Refrigeración"};
-	DefaultTableModel modelo = new DefaultTableModel(columnas, 0);	for(TipoAlimento alimento : lista){
-	Object[] fila = {
-	alimento.getCodigo(),
-                alimento.getNombre(),
-                alimento.getCategoria(),
-                alimento.getUnidadMedida(),
-                alimento.getProveedor(),
-                alimento.getPrecio(),
-                alimento.getStockDisponible(),
-                alimento.isRequiereRefrigeracion() ? "Sí" : "No"
-            };
-	modelo.addRow(fila);
-}
-	JTable tabla = new JTable(modelo);
-	JScrollPane panel = new JScrollPane(tabla);
-	ventana.add(panel);
+        // agregar la tabla alimento
+TipoAlimentoFormulario formulario = new TipoAlimentoFormulario();
+ventana.add(formulario.getPanel(), BorderLayout.WEST);
+
+        TipoAlimentoTabla tabla = new TipoAlimentoTabla(lista);
+        ventana.add(tabla.getPanel(), BorderLayout.CENTER);
+
         ventana.setVisible(true);
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

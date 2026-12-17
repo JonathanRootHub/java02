@@ -3,10 +3,12 @@ T_A\dominio\Configuracion.class
 T_A\aplicacion\TipoAlimentoRepositorioFactory.class
 T_A\aplicacion\ConfiguracionFactory.class
 T_A\App.class
-T_A\presentacion\TipoAlimentoSalida.class
 T_A\infraestructura\TipoAlimentoRepositorio.class
+T_A\presentacion\TipoAlimentoFormulario.class
 T_A\presentacion\TipoAlimentoConsola.class
-T_A\aplicacion\TipoAlimentoSalidaFactory.class
 T_A\dominio\TipoAlimento.class
-T_A\infraestructura\TipoAlimentoRepositorioJSON.class
+T_A\presentacion\TipoAlimentoTabla.class
 T_A\presentacion\TipoAlimentoVentana.class
+T_A\presentacion\TipoAlimentoSalida.class
+T_A\aplicacion\TipoAlimentoSalidaFactory.class
+T_A\infraestructura\TipoAlimentoRepositorioJSON.class
