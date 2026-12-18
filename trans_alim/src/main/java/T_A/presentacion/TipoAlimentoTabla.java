@@ -11,21 +11,18 @@ import java.awt.BorderLayout;
 import java.util.List;
 import java.util.function.Function;
 import javax.swing.JComponent;
+import javax.swing.JOptionPane;
 import javax.swing.JPanel;
 import javax.swing.JScrollPane;
+import javax.swing.JSplitPane;
 import javax.swing.JTable;
 import javax.swing.table.DefaultTableModel;
 
 public class TipoAlimentoTabla {
 
-    // Atributos
-
-    // Constructor
     private TipoAlimentoTabla() {
     }
 
-    // Métodos
-    // TipoAlimento reutiliza TU formulario y la tabla genérica
     public static JComponent tipoAlimento(List<TipoAlimento> lista) {
         JPanel panel = new JPanel(new BorderLayout(5, 5));
         TipoAlimentoFormulario formulario = new TipoAlimentoFormulario();
@@ -44,50 +41,89 @@ public class TipoAlimentoTabla {
     }
 
     public static JComponent supervisores(List<SupervisorLogistica> lista) {
-        return tabla(lista,
+        JComponent t = tabla(lista,
                 new String[]{"Código", "Nombre", "Cédula", "Teléfono", "Correo", "Zona asignada", "Turno", "Activo"},
                 s -> new Object[]{s.getCodigo(), s.getNombre(), s.getCedula(), s.getTelefono(),
                         s.getCorreo(), s.getZonaAsignada(), s.getTurno(), sn(s.isActivo())});
+        return conFormulario(t,
+                List.of("Código", "Nombre", "Cédula", "Teléfono", "Correo", "Zona asignada", "Turno"),
+                List.of("Activo"),
+                "SupervisorLogistica");
     }
 
     public static JComponent conductores(List<Conductor> lista) {
-        return tabla(lista,
+        JComponent t = tabla(lista,
                 new String[]{"Código", "Nombre", "Cédula", "Teléfono", "Licencia", "Años exp.", "Supervisor", "Disponible"},
                 c -> new Object[]{c.getCodigo(), c.getNombre(), c.getCedula(), c.getTelefono(),
                         c.getTipoLicencia(), c.getAniosExperiencia(), c.getCodigoSupervisor(), sn(c.isDisponible())});
+        return conFormulario(t,
+                List.of("Código", "Nombre", "Cédula", "Teléfono", "Licencia", "Años exp.", "Supervisor"),
+                List.of("Disponible"),
+                "Conductor");
     }
 
     public static JComponent clientes(List<Cliente> lista) {
-        return tabla(lista,
+        JComponent t = tabla(lista,
                 new String[]{"Código", "Razón social / Nombre", "RUC", "Tipo", "Teléfono", "Correo", "Ciudad", "Activo"},
                 c -> new Object[]{c.getCodigo(), c.getRazonSocial(), c.getRuc(), c.getTipoCliente(),
                         c.getTelefono(), c.getCorreo(), c.getCiudad(), sn(c.isActivo())});
+        return conFormulario(t,
+                List.of("Código", "Razón social / Nombre", "RUC", "Tipo", "Teléfono", "Correo", "Ciudad"),
+                List.of("Activo"),
+                "Cliente");
     }
 
     public static JComponent locales(List<Local> lista) {
-        return tabla(lista,
+        JComponent t = tabla(lista,
                 new String[]{"Código", "Nombre", "Tipo", "Dirección", "Ciudad", "Horario", "Capacidad (kg)", "Cámara fría"},
                 l -> new Object[]{l.getCodigo(), l.getNombre(), l.getTipo(), l.getDireccion(),
                         l.getCiudad(), l.getHorarioAtencion(), l.getCapacidadKg(), sn(l.isTieneCamaraFria())});
+        return conFormulario(t,
+                List.of("Código", "Nombre", "Tipo", "Dirección", "Ciudad", "Horario", "Capacidad (kg)"),
+                List.of("Cámara fría"),
+                "Local");
     }
 
     public static JComponent transportes(List<Transporte> lista) {
-        return tabla(lista,
+        JComponent t = tabla(lista,
                 new String[]{"Código", "Placa", "Marca", "Modelo", "Tipo de vehículo", "Capacidad (kg)", "Frío", "Estado"},
-                t -> new Object[]{t.getCodigo(), t.getPlaca(), t.getMarca(), t.getModelo(),
-                        t.getTipoVehiculo(), t.getCapacidadKg(), sn(t.isTieneFrio()), t.getEstado()});
+                tObj -> new Object[]{tObj.getCodigo(), tObj.getPlaca(), tObj.getMarca(), tObj.getModelo(),
+                        tObj.getTipoVehiculo(), tObj.getCapacidadKg(), sn(tObj.isTieneFrio()), tObj.getEstado()});
+        return conFormulario(t,
+                List.of("Código", "Placa", "Marca", "Modelo", "Tipo de vehículo", "Capacidad (kg)", "Estado"),
+                List.of("Frío"),
+                "Transporte");
     }
 
     public static JComponent envios(List<EnvioDetalle> lista) {
-        return tabla(lista,
+        JComponent t = tabla(lista,
                 new String[]{"Código", "Fecha", "Cliente", "Alimento", "Cantidad (kg)", "Origen", "Destino",
                         "Conductor", "Supervisor", "Placa", "Estado", "Cadena de frío"},
                 e -> new Object[]{e.getCodigo(), e.getFecha(), e.getCliente(), e.getAlimento(), e.getCantidadKg(),
                         e.getLocalOrigen(), e.getLocalDestino(), e.getConductor(), e.getSupervisor(),
                         e.getPlaca(), e.getEstado(), cadenaFrio(e)});
+        return conFormulario(t,
+                List.of("Código", "Fecha", "Cliente", "Alimento", "Cantidad (kg)", "Origen", "Destino",
+                        "Conductor", "Supervisor", "Placa", "Estado"),
+                List.of("Cadena de frío OK"),
+                "Envio");
     }
 
-    // Tabla de solo lectura, ordenable haciendo clic en el encabezado
+    private static JComponent conFormulario(JComponent tabla,
+                                          List<String> texto,
+                                          List<String> check,
+                                          String tituloEntidad) {
+        FormularioEntidades form = new FormularioEntidades(texto, check, valores ->
+                JOptionPane.showMessageDialog(tabla,
+                        tituloEntidad + " listo para grabar:\n" + valores,
+                        "Formulario", JOptionPane.INFORMATION_MESSAGE));
+
+        JSplitPane split = new JSplitPane(JSplitPane.HORIZONTAL_SPLIT, form, tabla);
+        split.setDividerLocation(350);
+        split.setResizeWeight(0.0);
+        return split;
+    }
+
     private static <T> JComponent tabla(List<T> lista, String[] encabezados, Function<T, Object[]> fila) {
         DefaultTableModel modelo = new DefaultTableModel(encabezados, 0) {
             @Override
@@ -95,7 +131,6 @@ public class TipoAlimentoTabla {
                 return false;
             }
 
-            // Para que los números se ordenen como números y no como texto
             @Override
             public Class<?> getColumnClass(int columna) {
                 Object valor = getRowCount() > 0 ? getValueAt(0, columna) : null;

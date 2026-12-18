@@ -8,6 +8,7 @@ T_A\presentacion\TransporteSalida.class
 T_A\infraestructura\LocalRepositorioTXT.class
 T_A\presentacion\LocalSalida.class
 T_A\presentacion\ConductorConsola.class
+T_A\presentacion\FormularioEntidades$OnGrabar.class
 T_A\aplicacion\RegistroEntidades$Item.class
 T_A\infraestructura\SupervisorLogisticaRepositorio.class
 T_A\presentacion\TipoAlimentoSalida.class
@@ -43,6 +44,7 @@ T_A\dominio\Local.class
 T_A\infraestructura\TransporteRepositorioTXT.class
 T_A\aplicacion\RegistroEntidades.class
 T_A\presentacion\TransporteConsola.class
+T_A\presentacion\FormularioEntidades.class
 T_A\presentacion\ConductorSalida.class
 T_A\dominio\Configuracion.class
 T_A\presentacion\SupervisorLogisticaSalida.class
