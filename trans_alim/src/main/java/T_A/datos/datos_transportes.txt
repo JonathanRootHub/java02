@@ -1,0 +1,5 @@
+TRA-001;PBA-1234;Hino;500;Camión refrigerado;6000.0;true;Disponible
+TRA-002;PCD-5678;Chevrolet;NPR;Camión refrigerado;4500.0;true;En ruta
+TRA-003;PBX-9012;Hino;300;Camión furgón;3500.0;false;Disponible
+TRA-004;PDE-3456;Isuzu;FTR;Camión furgón;8000.0;false;Mantenimiento
+TRA-005;PAB-7788;Mercedes-Benz;Atego;Camión refrigerado;9000.0;true;Disponible

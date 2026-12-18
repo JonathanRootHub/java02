@@ -1,9 +1,58 @@
 [
   {
+    "entidad": "TipoAlimento",
     "tipoArchivo": "JSON",
-    "nombreArchivo": "src/main/java/T_A/datos/datos.txt",
+    "nombreArchivo": "datos/datos.json",
     "tipoSalida": "Ventana",
-    "nombreArchivoHTML": "src/main/java/T_A/resultados/alimentos.html",
-    "nombrePlantillaHTML": "src/main/java/T_A/recursos/plantilla.html"
+    "nombreArchivoHTML": "resultados/alimentos.html",
+    "nombrePlantillaHTML": "recursos/plantilla.html"
+  },
+  {
+    "entidad": "SupervisorLogistica",
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "datos/datos_supervisores.json",
+    "tipoSalida": "HTML",
+    "nombreArchivoHTML": "resultados/supervisores.html",
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+  },
+  {
+    "entidad": "Conductor",
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "datos/datos_conductores.json",
+    "tipoSalida": "HTML",
+    "nombreArchivoHTML": "resultados/conductores.html",
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+  },
+  {
+    "entidad": "Cliente",
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "datos/datos_clientes.json",
+    "tipoSalida": "Ambos",
+    "nombreArchivoHTML": "resultados/clientes.html",
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+  },
+  {
+    "entidad": "Local",
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "datos/datos_locales.json",
+    "tipoSalida": "Ventana",
+    "nombreArchivoHTML": "resultados/locales.html",
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+  },
+  {
+    "entidad": "Transporte",
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "datos/datos_transportes.json",
+    "tipoSalida": "Ventana",
+    "nombreArchivoHTML": "resultados/transportes.html",
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+  },
+  {
+    "entidad": "Envio",
+    "tipoArchivo": "JSON",
+    "nombreArchivo": "datos/datos_envios.json",
+    "tipoSalida": "HTML",
+    "nombreArchivoHTML": "resultados/envios.html",
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
   }
 ]

@@ -3,7 +3,7 @@ package T_A.presentacion;
 import T_A.dominio.TipoAlimento;
 import java.util.List;
 
-public class TipoAlimentoConsola extends TipoAlimentoSalida {
+public class TipoAlimentoConsola {
 
     // ATRIBUTOS
 
@@ -12,7 +12,6 @@ public class TipoAlimentoConsola extends TipoAlimentoSalida {
     }
 
     // METODOS
-    @Override
     public void show(List<TipoAlimento> lista) {
         int contador = 0;
         for (TipoAlimento alimento : lista) {

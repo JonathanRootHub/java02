@@ -1,0 +1,62 @@
+[
+  {
+    "codigo": "LOC-001",
+    "nombre": "Bodega Central Carcelén",
+    "tipo": "Bodega",
+    "direccion": "Av. Eloy Alfaro N45-120",
+    "ciudad": "Quito",
+    "horarioAtencion": "06:00-18:00",
+    "capacidadKg": 50000,
+    "tieneCamaraFria": true
+  },
+  {
+    "codigo": "LOC-002",
+    "nombre": "Fábrica Lácteos Andinos",
+    "tipo": "Fábrica",
+    "direccion": "Panamericana Sur Km 12",
+    "ciudad": "Machachi",
+    "horarioAtencion": "05:00-17:00",
+    "capacidadKg": 20000,
+    "tieneCamaraFria": true
+  },
+  {
+    "codigo": "LOC-003",
+    "nombre": "Tienda La Despensa Cumbayá",
+    "tipo": "Tienda",
+    "direccion": "Av. Interoceánica Km 14",
+    "ciudad": "Cumbayá",
+    "horarioAtencion": "08:00-20:00",
+    "capacidadKg": 3000,
+    "tieneCamaraFria": true
+  },
+  {
+    "codigo": "LOC-004",
+    "nombre": "Bodega AgroSur",
+    "tipo": "Bodega",
+    "direccion": "Vía a Ambato Km 5",
+    "ciudad": "Latacunga",
+    "horarioAtencion": "07:00-16:00",
+    "capacidadKg": 80000,
+    "tieneCamaraFria": false
+  },
+  {
+    "codigo": "LOC-005",
+    "nombre": "Frigorífico Sierra",
+    "tipo": "Fábrica",
+    "direccion": "Calle Industrial 45",
+    "ciudad": "Santo Domingo",
+    "horarioAtencion": "06:00-18:00",
+    "capacidadKg": 30000,
+    "tieneCamaraFria": true
+  },
+  {
+    "codigo": "LOC-006",
+    "nombre": "Local El Fogón La Floresta",
+    "tipo": "Tienda",
+    "direccion": "Calle Andalucía N24-150",
+    "ciudad": "Quito",
+    "horarioAtencion": "10:00-22:00",
+    "capacidadKg": 800,
+    "tieneCamaraFria": true
+  }
+]

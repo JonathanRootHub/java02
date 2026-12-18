@@ -1,0 +1,93 @@
+[
+  {
+    "codigo": "ENV-001",
+    "fecha": "2026-12-01",
+    "codigoCliente": "CLI-001",
+    "codigoConductor": "CON-001",
+    "codigoSupervisor": "SUP-001",
+    "codigoTransporte": "TRA-001",
+    "codigoTipoAlimento": "ALM-001",
+    "codigoLocalOrigen": "LOC-002",
+    "codigoLocalDestino": "LOC-003",
+    "cantidadKg": 1200.0,
+    "estado": "Entregado"
+  },
+  {
+    "codigo": "ENV-002",
+    "fecha": "2026-12-02",
+    "codigoCliente": "CLI-002",
+    "codigoConductor": "CON-002",
+    "codigoSupervisor": "SUP-001",
+    "codigoTransporte": "TRA-002",
+    "codigoTipoAlimento": "ALM-003",
+    "codigoLocalOrigen": "LOC-005",
+    "codigoLocalDestino": "LOC-006",
+    "cantidadKg": 800.0,
+    "estado": "Entregado"
+  },
+  {
+    "codigo": "ENV-003",
+    "fecha": "2026-12-05",
+    "codigoCliente": "CLI-001",
+    "codigoConductor": "CON-005",
+    "codigoSupervisor": "SUP-003",
+    "codigoTransporte": "TRA-003",
+    "codigoTipoAlimento": "ALM-006",
+    "codigoLocalOrigen": "LOC-004",
+    "codigoLocalDestino": "LOC-001",
+    "cantidadKg": 3000.0,
+    "estado": "Entregado"
+  },
+  {
+    "codigo": "ENV-004",
+    "fecha": "2026-12-09",
+    "codigoCliente": "CLI-004",
+    "codigoConductor": "CON-006",
+    "codigoSupervisor": "SUP-002",
+    "codigoTransporte": "TRA-005",
+    "codigoTipoAlimento": "ALM-004",
+    "codigoLocalOrigen": "LOC-005",
+    "codigoLocalDestino": "LOC-001",
+    "cantidadKg": 5000.0,
+    "estado": "En ruta"
+  },
+  {
+    "codigo": "ENV-005",
+    "fecha": "2026-12-12",
+    "codigoCliente": "CLI-003",
+    "codigoConductor": "CON-001",
+    "codigoSupervisor": "SUP-001",
+    "codigoTransporte": "TRA-001",
+    "codigoTipoAlimento": "ALM-010",
+    "codigoLocalOrigen": "LOC-001",
+    "codigoLocalDestino": "LOC-003",
+    "cantidadKg": 400.0,
+    "estado": "Aprobado"
+  },
+  {
+    "codigo": "ENV-006",
+    "fecha": "2026-12-15",
+    "codigoCliente": "CLI-001",
+    "codigoConductor": "CON-002",
+    "codigoSupervisor": "SUP-001",
+    "codigoTransporte": "TRA-003",
+    "codigoTipoAlimento": "ALM-002",
+    "codigoLocalOrigen": "LOC-002",
+    "codigoLocalDestino": "LOC-003",
+    "cantidadKg": 300.0,
+    "estado": "Pendiente"
+  },
+  {
+    "codigo": "ENV-007",
+    "fecha": "2026-12-17",
+    "codigoCliente": "CLI-004",
+    "codigoConductor": "CON-005",
+    "codigoSupervisor": "SUP-003",
+    "codigoTransporte": "TRA-003",
+    "codigoTipoAlimento": "ALM-008",
+    "codigoLocalOrigen": "LOC-004",
+    "codigoLocalDestino": "LOC-001",
+    "cantidadKg": 2000.0,
+    "estado": "Pendiente"
+  }
+]

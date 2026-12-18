@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listado de Envíos</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7f5;
+      color: #1f2937;
+      margin: 0;
+      padding: 32px 16px;
+    }
+    .contenedor {
+      max-width: 1150px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+      padding: 28px;
+    }
+    .encabezado {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      border-bottom: 2px solid #e5e7eb;
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 0;
+      font-size: 24px;
+      color: #14532d;
+    }
+    .subtitulo {
+      margin: 4px 0 0;
+      font-size: 14px;
+      color: #6b7280;
+    }
+    .resumen {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tarjeta {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      padding: 10px 14px;
+      min-width: 120px;
+    }
+    .tarjeta span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #166534;
+      font-weight: 700;
+    }
+    .tarjeta strong {
+      font-size: 18px;
+      color: #14532d;
+    }
+    .tabla-wrap {
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th {
+      background: #166534;
+      color: #ffffff;
+      text-align: left;
+      padding: 12px 14px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    td {
+      padding: 11px 14px;
+      border-bottom: 1px solid #e5e7eb;
+      vertical-align: middle;
+    }
+    tbody tr:nth-child(even) {
+      background: #f9fafb;
+    }
+    tbody tr:hover {
+      background: #ecfdf5;
+    }
+    .num {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .badge-si {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+    .badge-no {
+      background: #f3f4f6;
+      color: #4b5563;
+    }
+    .badge-ok {
+      background: #dcfce7;
+      color: #166534;
+    }
+    .badge-info {
+      background: #dbeafe;
+      color: #1d4ed8;
+    }
+    .badge-warn {
+      background: #fef3c7;
+      color: #92400e;
+    }
+    .badge-alerta {
+      background: #fee2e2;
+      color: #b91c1c;
+    }
+  </style>
+</head>
+<body>
+  <div class="contenedor">
+    <div class="encabezado">
+      <div>
+        <h2>Listado de Envíos</h2>
+        <p class="subtitulo">Reporte generado desde trans_alim</p>
+      </div>
+      <div class="resumen">
+          <div class="tarjeta"><span>Envíos</span><strong>7</strong></div><div class="tarjeta"><span>Entregados</span><strong>3</strong></div><div class="tarjeta"><span>Kg transportados</span><strong>12700</strong></div><div class="tarjeta"><span>Alertas de frío</span><strong>1</strong></div>
+        </div>
+      </div>
+    <div class="tabla-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th><th>Código</th><th>Fecha</th><th>Cliente</th><th>Alimento</th><th class="num">Cantidad (kg)</th><th>Origen</th><th>Destino</th><th>Conductor</th><th>Supervisor</th><th>Placa</th><th>Estado</th><th>Cadena de frío</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td><strong>ENV-001</strong></td><td>2026-12-01</td><td>Supermercados La Despensa Cía. Ltda.</td><td>Leche pasteurizada entera</td><td class="num">1200</td><td>Fábrica Lácteos Andinos</td><td>Tienda La Despensa Cumbayá</td><td>Juan Pérez Loor</td><td>Carlos Andrade Mena</td><td>PBA-1234</td><td><span class="badge badge-ok">Entregado</span></td><td><span class="badge badge-ok">OK</span></td></tr>
+<tr><td>2</td><td><strong>ENV-002</strong></td><td>2026-12-02</td><td>Restaurante El Fogón</td><td>Pechuga de pollo refrigerada</td><td class="num">800</td><td>Frigorífico Sierra</td><td>Local El Fogón La Floresta</td><td>Pedro Guamán Tipán</td><td>Carlos Andrade Mena</td><td>PCD-5678</td><td><span class="badge badge-ok">Entregado</span></td><td><span class="badge badge-ok">OK</span></td></tr>
+<tr><td>3</td><td><strong>ENV-003</strong></td><td>2026-12-05</td><td>Supermercados La Despensa Cía. Ltda.</td><td>Arroz blanco de grano largo</td><td class="num">3000</td><td>Bodega AgroSur</td><td>Bodega Central Carcelén</td><td>Santiago Ruiz Cabezas</td><td>Marco Villacís Toapanta</td><td>PBX-9012</td><td><span class="badge badge-ok">Entregado</span></td><td><span class="badge badge-no">No aplica</span></td></tr>
+<tr><td>4</td><td><strong>ENV-004</strong></td><td>2026-12-09</td><td>Distribuidora Andina S.A.</td><td>Carne de res molida</td><td class="num">5000</td><td>Frigorífico Sierra</td><td>Bodega Central Carcelén</td><td>Diego Narváez Pozo</td><td>Lucía Paredes Vaca</td><td>PAB-7788</td><td><span class="badge badge-info">En ruta</span></td><td><span class="badge badge-ok">OK</span></td></tr>
+<tr><td>5</td><td><strong>ENV-005</strong></td><td>2026-12-12</td><td>María Fernanda Torres</td><td>Pulpa de mora congelada</td><td class="num">400</td><td>Bodega Central Carcelén</td><td>Tienda La Despensa Cumbayá</td><td>Juan Pérez Loor</td><td>Carlos Andrade Mena</td><td>PBA-1234</td><td><span class="badge badge-info">Aprobado</span></td><td><span class="badge badge-ok">OK</span></td></tr>
+<tr><td>6</td><td><strong>ENV-006</strong></td><td>2026-12-15</td><td>Supermercados La Despensa Cía. Ltda.</td><td>Queso fresco artesanal</td><td class="num">300</td><td>Fábrica Lácteos Andinos</td><td>Tienda La Despensa Cumbayá</td><td>Pedro Guamán Tipán</td><td>Carlos Andrade Mena</td><td>PBX-9012</td><td><span class="badge badge-warn">Pendiente</span></td><td><span class="badge badge-alerta">Revisar</span></td></tr>
+<tr><td>7</td><td><strong>ENV-007</strong></td><td>2026-12-17</td><td>Distribuidora Andina S.A.</td><td>Aceite vegetal refinado</td><td class="num">2000</td><td>Bodega AgroSur</td><td>Bodega Central Carcelén</td><td>Santiago Ruiz Cabezas</td><td>Marco Villacís Toapanta</td><td>PBX-9012</td><td><span class="badge badge-warn">Pendiente</span></td><td><span class="badge badge-no">No aplica</span></td></tr>
+
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

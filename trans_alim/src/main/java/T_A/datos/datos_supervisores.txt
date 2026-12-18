@@ -1,0 +1,4 @@
+SUP-001;Carlos Andrade Mena;1700000011;0991000001;c.andrade@transalim.ec;Quito Norte;Matutino;true
+SUP-002;Lucía Paredes Vaca;1700000022;0991000002;l.paredes@transalim.ec;Quito Sur;Vespertino;true
+SUP-003;Marco Villacís Toapanta;1700000033;0991000003;m.villacis@transalim.ec;Valle de los Chillos;Matutino;true
+SUP-004;Daniela Salazar Cevallos;1700000044;0991000004;d.salazar@transalim.ec;Guayaquil;Nocturno;false

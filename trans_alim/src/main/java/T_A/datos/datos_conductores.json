@@ -1,0 +1,62 @@
+[
+  {
+    "codigo": "CON-001",
+    "nombre": "Juan Pérez Loor",
+    "cedula": "1710000101",
+    "telefono": "0981000001",
+    "tipoLicencia": "E",
+    "aniosExperiencia": 12,
+    "codigoSupervisor": "SUP-001",
+    "disponible": true
+  },
+  {
+    "codigo": "CON-002",
+    "nombre": "Pedro Guamán Tipán",
+    "cedula": "1710000202",
+    "telefono": "0981000002",
+    "tipoLicencia": "C",
+    "aniosExperiencia": 8,
+    "codigoSupervisor": "SUP-001",
+    "disponible": true
+  },
+  {
+    "codigo": "CON-003",
+    "nombre": "Luis Chicaiza Anrango",
+    "cedula": "1710000303",
+    "telefono": "0981000003",
+    "tipoLicencia": "E",
+    "aniosExperiencia": 15,
+    "codigoSupervisor": "SUP-002",
+    "disponible": false
+  },
+  {
+    "codigo": "CON-004",
+    "nombre": "Mario Quishpe Yánez",
+    "cedula": "1710000404",
+    "telefono": "0981000004",
+    "tipoLicencia": "D",
+    "aniosExperiencia": 6,
+    "codigoSupervisor": "SUP-002",
+    "disponible": true
+  },
+  {
+    "codigo": "CON-005",
+    "nombre": "Santiago Ruiz Cabezas",
+    "cedula": "1710000505",
+    "telefono": "0981000005",
+    "tipoLicencia": "E",
+    "aniosExperiencia": 5,
+    "codigoSupervisor": "SUP-003",
+    "disponible": true
+  },
+  {
+    "codigo": "CON-006",
+    "nombre": "Diego Narváez Pozo",
+    "cedula": "1710000606",
+    "telefono": "0981000006",
+    "tipoLicencia": "C",
+    "aniosExperiencia": 3,
+    "codigoSupervisor": "SUP-002",
+    "disponible": true
+  }
+]

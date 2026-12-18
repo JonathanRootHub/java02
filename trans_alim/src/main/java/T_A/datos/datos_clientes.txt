@@ -1,0 +1,5 @@
+CLI-001;Supermercados La Despensa Cía. Ltda.;1790000001001;Empresa;022000001;compras@ladespensa.ec;Quito;true
+CLI-002;Restaurante El Fogón;1790000002001;Empresa;022000002;gerencia@elfogon.ec;Quito;true
+CLI-003;María Fernanda Torres;1710000003001;Persona natural;0997000003;mf.torres@correo.ec;Cumbayá;true
+CLI-004;Distribuidora Andina S.A.;1790000004001;Empresa;032000004;pedidos@distandina.ec;Ambato;true
+CLI-005;Hotel Mirador del Valle;1790000005001;Empresa;062000005;compras@miradorvalle.ec;Otavalo;false

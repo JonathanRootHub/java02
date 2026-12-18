@@ -1,0 +1,42 @@
+[
+  {
+    "codigo": "SUP-001",
+    "nombre": "Carlos Andrade Mena",
+    "cedula": "1700000011",
+    "telefono": "0991000001",
+    "correo": "c.andrade@transalim.ec",
+    "zonaAsignada": "Quito Norte",
+    "turno": "Matutino",
+    "activo": true
+  },
+  {
+    "codigo": "SUP-002",
+    "nombre": "Lucía Paredes Vaca",
+    "cedula": "1700000022",
+    "telefono": "0991000002",
+    "correo": "l.paredes@transalim.ec",
+    "zonaAsignada": "Quito Sur",
+    "turno": "Vespertino",
+    "activo": true
+  },
+  {
+    "codigo": "SUP-003",
+    "nombre": "Marco Villacís Toapanta",
+    "cedula": "1700000033",
+    "telefono": "0991000003",
+    "correo": "m.villacis@transalim.ec",
+    "zonaAsignada": "Valle de los Chillos",
+    "turno": "Matutino",
+    "activo": true
+  },
+  {
+    "codigo": "SUP-004",
+    "nombre": "Daniela Salazar Cevallos",
+    "cedula": "1700000044",
+    "telefono": "0991000004",
+    "correo": "d.salazar@transalim.ec",
+    "zonaAsignada": "Guayaquil",
+    "turno": "Nocturno",
+    "activo": false
+  }
+]

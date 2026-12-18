@@ -1,0 +1,6 @@
+LOC-001;Bodega Central Carcelén;Bodega;Av. Eloy Alfaro N45-120;Quito;06:00-18:00;50000;true
+LOC-002;Fábrica Lácteos Andinos;Fábrica;Panamericana Sur Km 12;Machachi;05:00-17:00;20000;true
+LOC-003;Tienda La Despensa Cumbayá;Tienda;Av. Interoceánica Km 14;Cumbayá;08:00-20:00;3000;true
+LOC-004;Bodega AgroSur;Bodega;Vía a Ambato Km 5;Latacunga;07:00-16:00;80000;false
+LOC-005;Frigorífico Sierra;Fábrica;Calle Industrial 45;Santo Domingo;06:00-18:00;30000;true
+LOC-006;Local El Fogón La Floresta;Tienda;Calle Andalucía N24-150;Quito;10:00-22:00;800;true

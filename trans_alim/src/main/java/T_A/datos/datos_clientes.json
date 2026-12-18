@@ -1,0 +1,52 @@
+[
+  {
+    "codigo": "CLI-001",
+    "razonSocial": "Supermercados La Despensa Cía. Ltda.",
+    "ruc": "1790000001001",
+    "tipoCliente": "Empresa",
+    "telefono": "022000001",
+    "correo": "compras@ladespensa.ec",
+    "ciudad": "Quito",
+    "activo": true
+  },
+  {
+    "codigo": "CLI-002",
+    "razonSocial": "Restaurante El Fogón",
+    "ruc": "1790000002001",
+    "tipoCliente": "Empresa",
+    "telefono": "022000002",
+    "correo": "gerencia@elfogon.ec",
+    "ciudad": "Quito",
+    "activo": true
+  },
+  {
+    "codigo": "CLI-003",
+    "razonSocial": "María Fernanda Torres",
+    "ruc": "1710000003001",
+    "tipoCliente": "Persona natural",
+    "telefono": "0997000003",
+    "correo": "mf.torres@correo.ec",
+    "ciudad": "Cumbayá",
+    "activo": true
+  },
+  {
+    "codigo": "CLI-004",
+    "razonSocial": "Distribuidora Andina S.A.",
+    "ruc": "1790000004001",
+    "tipoCliente": "Empresa",
+    "telefono": "032000004",
+    "correo": "pedidos@distandina.ec",
+    "ciudad": "Ambato",
+    "activo": true
+  },
+  {
+    "codigo": "CLI-005",
+    "razonSocial": "Hotel Mirador del Valle",
+    "ruc": "1790000005001",
+    "tipoCliente": "Empresa",
+    "telefono": "062000005",
+    "correo": "compras@miradorvalle.ec",
+    "ciudad": "Otavalo",
+    "activo": false
+  }
+]

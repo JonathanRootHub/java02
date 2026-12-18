@@ -12,7 +12,7 @@ public class TipoAlimentoSalida {
     private final String rutaPlantilla;
 
     public TipoAlimentoSalida() {
-        this("src/main/java/T_A/recursos/plantilla.html");
+        this("src/main/java/T_A/plantilla.html");
     }
 
     public TipoAlimentoSalida(String rutaPlantilla) {
@@ -66,10 +66,6 @@ public class TipoAlimentoSalida {
         } catch (Exception e) {
             throw new RuntimeException("Error al generar el HTML desde la plantilla", e);
         }
-    }
-
-    public void show(List<TipoAlimento> lista) {
-        generar(lista, "src/main/java/T_A/resultados/alimentos.html");
     }
 
     private String escaparHtml(String valor) {

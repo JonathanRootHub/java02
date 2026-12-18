@@ -1,0 +1,52 @@
+[
+  {
+    "codigo": "TRA-001",
+    "placa": "PBA-1234",
+    "marca": "Hino",
+    "modelo": "500",
+    "tipoVehiculo": "Camión refrigerado",
+    "capacidadKg": 6000.0,
+    "tieneFrio": true,
+    "estado": "Disponible"
+  },
+  {
+    "codigo": "TRA-002",
+    "placa": "PCD-5678",
+    "marca": "Chevrolet",
+    "modelo": "NPR",
+    "tipoVehiculo": "Camión refrigerado",
+    "capacidadKg": 4500.0,
+    "tieneFrio": true,
+    "estado": "En ruta"
+  },
+  {
+    "codigo": "TRA-003",
+    "placa": "PBX-9012",
+    "marca": "Hino",
+    "modelo": "300",
+    "tipoVehiculo": "Camión furgón",
+    "capacidadKg": 3500.0,
+    "tieneFrio": false,
+    "estado": "Disponible"
+  },
+  {
+    "codigo": "TRA-004",
+    "placa": "PDE-3456",
+    "marca": "Isuzu",
+    "modelo": "FTR",
+    "tipoVehiculo": "Camión furgón",
+    "capacidadKg": 8000.0,
+    "tieneFrio": false,
+    "estado": "Mantenimiento"
+  },
+  {
+    "codigo": "TRA-005",
+    "placa": "PAB-7788",
+    "marca": "Mercedes-Benz",
+    "modelo": "Atego",
+    "tipoVehiculo": "Camión refrigerado",
+    "capacidadKg": 9000.0,
+    "tieneFrio": true,
+    "estado": "Disponible"
+  }
+]
