@@ -1,13 +1,14 @@
 package T_A.presentacion;
 
+import T_A.dominio.TipoAlimento;
 import java.awt.BorderLayout;
+import java.util.List;
 import javax.swing.JComponent;
 import javax.swing.JFrame;
 import javax.swing.JTabbedPane;
 import javax.swing.SwingUtilities;
 
-
-public class TipoAlimentoVentana {
+public class TipoAlimentoVentana extends TipoAlimentoSalida {
 
     // Atributos
     private final String titulo;
@@ -25,6 +26,14 @@ public class TipoAlimentoVentana {
     // Métodos
     public void agregar(String nombrePestana, JComponent panel) {
         pestanas.addTab(nombrePestana, panel);
+    }
+
+    @Override
+    public void show(List<TipoAlimento> lista) {
+        if (lista != null) {
+            agregar("Alimentos", TipoAlimentoTabla.tipoAlimento(lista));
+        }
+        mostrar();
     }
 
     public void mostrar() {

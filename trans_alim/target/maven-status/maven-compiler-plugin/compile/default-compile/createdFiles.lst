@@ -1,3 +1,4 @@
+T_A\infraestructura\TipoAlimentoDB.class
 T_A\infraestructura\TipoAlimentoRepositorioTXT.class
 T_A\aplicacion\TipoAlimentoRepositorioFactory.class
 T_A\aplicacion\ConfiguracionFactory.class
@@ -14,6 +15,7 @@ T_A\infraestructura\SupervisorLogisticaRepositorio.class
 T_A\presentacion\TipoAlimentoSalida.class
 T_A\infraestructura\EnvioRepositorioJSON.class
 T_A\infraestructura\SupervisorLogisticaRepositorioTXT.class
+T_A\aplicacion\TipoAlimentoSalidaFactory.class
 T_A\infraestructura\EnvioRepositorioTXT.class
 T_A\aplicacion\SupervisorLogisticaRepositorioFactory.class
 T_A\infraestructura\ClienteRepositorioTXT.class

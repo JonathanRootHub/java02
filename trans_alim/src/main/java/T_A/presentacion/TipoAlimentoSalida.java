@@ -12,11 +12,16 @@ public class TipoAlimentoSalida {
     private final String rutaPlantilla;
 
     public TipoAlimentoSalida() {
-        this("src/main/java/T_A/plantilla.html");
+        this("src/main/java/T_A/recursos/plantilla.html");
     }
 
     public TipoAlimentoSalida(String rutaPlantilla) {
         this.rutaPlantilla = rutaPlantilla;
+    }
+
+    // Método exigido por App.java y por el polimorfismo de TipoAlimentoSalidaFactory
+    public void show(List<TipoAlimento> lista) {
+        generar(lista, "src/main/java/T_A/resultados/alimentos.html");
     }
 
     public void generar(List<TipoAlimento> lista, String rutaSalida) {

@@ -1,11 +1,14 @@
 [
   {
     "entidad": "TipoAlimento",
-    "tipoArchivo": "JSON",
-    "nombreArchivo": "datos/datos.json",
+    "tipoEntrada": "JSON",
+    "nombreArchivo": "src/main/java/T_A/datos/datos.json",
     "tipoSalida": "Ventana",
     "nombreArchivoHTML": "resultados/alimentos.html",
-    "nombrePlantillaHTML": "recursos/plantilla.html"
+    "nombrePlantillaHTML": "recursos/plantilla.html",
+    "DB_Database":"mysql:driver:trans_alimbd",
+    "DB_User":"admin",
+    "DB_Password":"admin"
   },
   {
     "entidad": "SupervisorLogistica",

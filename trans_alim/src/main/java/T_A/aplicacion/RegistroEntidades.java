@@ -55,50 +55,50 @@ public class RegistroEntidades {
         Map<String, Item<?>> m = new LinkedHashMap<>();
 
         m.put("TipoAlimento", new Item<>(
-                (c, all) -> TipoAlimentoRepositorioFactory.get(c.getTipoArchivo(), basePath(c)).getAll(),
+                (c, all) -> TipoAlimentoRepositorioFactory.get(c).getAll(),
                 new TipoAlimentoConsola()::show,
                 p -> new TipoAlimentoSalida(p)::generar,
                 TipoAlimentoTabla::tipoAlimento));
 
         m.put("SupervisorLogistica", new Item<>(
-                (c, all) -> SupervisorLogisticaRepositorioFactory.get(c.getTipoArchivo(), basePath(c)).getAll(),
+                (c, all) -> SupervisorLogisticaRepositorioFactory.get(c.getTipoEntrada(), basePath(c)).getAll(),
                 new SupervisorLogisticaConsola()::show,
                 p -> new SupervisorLogisticaSalida(p)::generar,
                 TipoAlimentoTabla::supervisores));
 
         m.put("Conductor", new Item<>(
-                (c, all) -> ConductorRepositorioFactory.get(c.getTipoArchivo(), basePath(c)).getAll(),
+                (c, all) -> ConductorRepositorioFactory.get(c.getTipoEntrada(), basePath(c)).getAll(),
                 new ConductorConsola()::show,
                 p -> new ConductorSalida(p)::generar,
                 TipoAlimentoTabla::conductores));
 
         m.put("Cliente", new Item<>(
-                (c, all) -> ClienteRepositorioFactory.get(c.getTipoArchivo(), basePath(c)).getAll(),
+                (c, all) -> ClienteRepositorioFactory.get(c.getTipoEntrada(), basePath(c)).getAll(),
                 new ClienteConsola()::show,
                 p -> new ClienteSalida(p)::generar,
                 TipoAlimentoTabla::clientes));
 
         m.put("Local", new Item<>(
-                (c, all) -> LocalRepositorioFactory.get(c.getTipoArchivo(), basePath(c)).getAll(),
+                (c, all) -> LocalRepositorioFactory.get(c.getTipoEntrada(), basePath(c)).getAll(),
                 new LocalConsola()::show,
                 p -> new LocalSalida(p)::generar,
                 TipoAlimentoTabla::locales));
 
         m.put("Transporte", new Item<>(
-                (c, all) -> TransporteRepositorioFactory.get(c.getTipoArchivo(), basePath(c)).getAll(),
+                (c, all) -> TransporteRepositorioFactory.get(c.getTipoEntrada(), basePath(c)).getAll(),
                 new TransporteConsola()::show,
                 p -> new TransporteSalida(p)::generar,
                 TipoAlimentoTabla::transportes));
 
         m.put("Envio", new Item<>(
                 (c, all) -> EnvioDetalleFactory.get(
-                        EnvioRepositorioFactory.get(c.getTipoArchivo(), basePath(c)).getAll(),
-                        ClienteRepositorioFactory.get(all.get("Cliente").getTipoArchivo(), basePath(all.get("Cliente"))).getAll(),
-                        ConductorRepositorioFactory.get(all.get("Conductor").getTipoArchivo(), basePath(all.get("Conductor"))).getAll(),
-                        SupervisorLogisticaRepositorioFactory.get(all.get("SupervisorLogistica").getTipoArchivo(), basePath(all.get("SupervisorLogistica"))).getAll(),
-                        TransporteRepositorioFactory.get(all.get("Transporte").getTipoArchivo(), basePath(all.get("Transporte"))).getAll(),
-                        TipoAlimentoRepositorioFactory.get(all.get("TipoAlimento").getTipoArchivo(), basePath(all.get("TipoAlimento"))).getAll(),
-                        LocalRepositorioFactory.get(all.get("Local").getTipoArchivo(), basePath(all.get("Local"))).getAll()),
+                        EnvioRepositorioFactory.get(c.getTipoEntrada(), basePath(c)).getAll(),
+                        ClienteRepositorioFactory.get(all.get("Cliente").getTipoEntrada(), basePath(all.get("Cliente"))).getAll(),
+                        ConductorRepositorioFactory.get(all.get("Conductor").getTipoEntrada(), basePath(all.get("Conductor"))).getAll(),
+                        SupervisorLogisticaRepositorioFactory.get(all.get("SupervisorLogistica").getTipoEntrada(), basePath(all.get("SupervisorLogistica"))).getAll(),
+                        TransporteRepositorioFactory.get(all.get("Transporte").getTipoEntrada(), basePath(all.get("Transporte"))).getAll(),
+                        TipoAlimentoRepositorioFactory.get(all.get("TipoAlimento")).getAll(),
+                        LocalRepositorioFactory.get(all.get("Local").getTipoEntrada(), basePath(all.get("Local"))).getAll()),
                 new EnvioConsola()::show,
                 p -> new EnvioSalida(p)::generar,
                 TipoAlimentoTabla::envios));

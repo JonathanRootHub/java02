@@ -24,13 +24,27 @@ public class ConfiguracionFactory {
 
             for (JsonElement elemento : datos) {
                 JsonObject campos = elemento.getAsJsonObject();
+
+                String entidad = getStringOrDefault(campos, "entidad", "");
+                String tipoEntrada = getStringOrDefault(campos, "tipoEntrada", "");
+                String nombreArchivo = getStringOrDefault(campos, "nombreArchivo", "");
+                String tipoSalida = getStringOrDefault(campos, "tipoSalida", "CONSOLA");
+                String nombreArchivoHTML = getStringOrDefault(campos, "nombreArchivoHTML", "");
+                String nombrePlantillaHTML = getStringOrDefault(campos, "nombrePlantillaHTML", "");
+                String dbDatabase = getStringOrDefault(campos, "DB_Database", "");
+                String dbUser = getStringOrDefault(campos, "DB_User", "");
+                String dbPassword = getStringOrDefault(campos, "DB_Password", "");
+
                 Configuracion config = new Configuracion(
-                        campos.get("entidad").getAsString(),
-                        campos.get("tipoArchivo").getAsString(),
-                        campos.get("nombreArchivo").getAsString(),
-                        campos.get("tipoSalida").getAsString(),
-                        campos.get("nombreArchivoHTML").getAsString(),
-                        campos.get("nombrePlantillaHTML").getAsString()
+                        entidad,
+                        tipoEntrada,
+                        nombreArchivo,
+                        tipoSalida,
+                        nombreArchivoHTML,
+                        nombrePlantillaHTML,
+                        dbDatabase,
+                        dbUser,
+                        dbPassword
                 );
                 mapa.put(config.getEntidad(), config);
             }
@@ -40,16 +54,37 @@ public class ConfiguracionFactory {
             }
             return mapa;
         } catch (Exception e) {
-            throw new RuntimeException("Error lectura config.json: ", e);
+            throw new RuntimeException("Error lectura config.json: " + e.getMessage(), e);
         }
     }
 
-    // Devuelve la configuración de una sola entidad
+    // Devuelve la configuración de una sola entidad (ignora mayúsculas/minúsculas)
     public static Configuracion get(String entidad) {
-        Configuracion config = getAll().get(entidad);
-        if (config == null) {
-            throw new RuntimeException("No hay configuración para la entidad: " + entidad);
+        Map<String, Configuracion> todas = getAll();
+        Configuracion directa = todas.get(entidad);
+        if (directa != null) {
+            return directa;
         }
-        return config;
+        return todas.entrySet().stream()
+                .filter(e -> e.getKey().equalsIgnoreCase(entidad))
+                .map(Map.Entry::getValue)
+                .findFirst()
+                .orElseThrow(() -> new RuntimeException("No hay configuración para la entidad: " + entidad));
+    }
+
+    // Sobrecarga para App.main(args): si no pasan entidad, toma la primera de config.json
+    public static Configuracion get(String[] args) {
+        Map<String, Configuracion> todas = getAll();
+        if (args != null && args.length > 0 && !args[0].isBlank()) {
+            return get(args[0].trim());
+        }
+        return todas.values().iterator().next();
+    }
+
+    private static String getStringOrDefault(JsonObject obj, String key, String def) {
+        if (obj == null || !obj.has(key) || obj.get(key).isJsonNull()) {
+            return def;
+        }
+        return obj.get(key).getAsString();
     }
 }

@@ -3,27 +3,36 @@ package T_A.dominio;
 public class Configuracion {
     // Atributos
     private String entidad;
-    private String tipoArchivo;
+    private String tipoEntrada;
     private String nombreArchivo;
     private String tipoSalida;
     private String nombreArchivoHTML;
     private String nombrePlantillaHTML;
+    private String DB_Database;
+    private String DB_User;
+    private String DB_Password;
 
     // Constructor
     public Configuracion(
             String entidad,
-            String tipoArchivo,
+            String tipoEntrada,
             String nombreArchivo,
             String tipoSalida,
             String nombreArchivoHTML,
-            String nombrePlantillaHTML
+            String nombrePlantillaHTML,
+            String DB_Database,
+            String DB_User,
+            String DB_Password
     ) {
         this.entidad = entidad;
-        this.tipoArchivo = tipoArchivo;
+        this.tipoEntrada = tipoEntrada;
         this.nombreArchivo = nombreArchivo;
         this.tipoSalida = tipoSalida;
         this.nombreArchivoHTML = nombreArchivoHTML;
         this.nombrePlantillaHTML = nombrePlantillaHTML;
+        this.DB_Database = DB_Database;
+        this.DB_User = DB_User;
+        this.DB_Password = DB_Password;
     }
 
     // Métodos getters
@@ -31,8 +40,8 @@ public class Configuracion {
         return entidad;
     }
 
-    public String getTipoArchivo() {
-        return tipoArchivo;
+    public String getTipoEntrada() {
+        return tipoEntrada;
     }
 
     public String getNombreArchivo() {
@@ -49,5 +58,17 @@ public class Configuracion {
 
     public String getNombrePlantillaHTML() {
         return nombrePlantillaHTML;
+    }
+
+    public String getDB_Database() {
+        return DB_Database;
+    }
+
+    public String getDB_User() {
+        return DB_User;
+    }
+
+    public String getDB_Password() {
+        return DB_Password;
     }
 }
