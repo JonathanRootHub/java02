@@ -31,7 +31,7 @@ public class TipoAlimentoVentana extends TipoAlimentoSalida {
     @Override
     public void show(List<TipoAlimento> lista) {
         if (lista != null) {
-            agregar("Alimentos", TipoAlimentoTabla.tipoAlimento(lista));
+            agregar("Alimentos", TipoAlimentoTabla.tipoAlimento(() -> lista));
         }
         mostrar();
     }
@@ -45,6 +45,11 @@ public class TipoAlimentoVentana extends TipoAlimentoSalida {
             ventana.setLocationRelativeTo(null);
             ventana.setLayout(new BorderLayout());
             ventana.add(pestanas, BorderLayout.CENTER);
+            // Al cambiar de pestaña se vuelven a leer los datos
+            pestanas.addChangeListener(e -> {
+                Object r = ((JComponent) pestanas.getSelectedComponent()).getClientProperty("refrescar");
+                if (r instanceof Runnable refrescar) refrescar.run();
+            });
             ventana.setVisible(true);
         });
     }

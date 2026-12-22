@@ -59,7 +59,7 @@ public class PlantillaHtml {
         }
     }
 
-    private static void abrirEnNavegador(Path archivo) {
+    static void abrirEnNavegador(Path archivo) {
         Path rutaAbsoluta = archivo.toAbsolutePath();
         try {
             if (Desktop.isDesktopSupported() && Desktop.getDesktop().isSupported(Desktop.Action.BROWSE)) {

@@ -39,11 +39,11 @@ public class TipoAlimentoSalida {
                 boolean refri = a.isRequiereRefrigeracion();
                 filas.append("<tr>")
                      .append("<td>").append(i).append("</td>")
-                     .append("<td>").append(escaparHtml(a.getCodigo())).append("</td>")
-                     .append("<td><strong>").append(escaparHtml(a.getNombre())).append("</strong></td>")
-                     .append("<td>").append(escaparHtml(a.getCategoria())).append("</td>")
-                     .append("<td>").append(escaparHtml(a.getUnidadMedida())).append("</td>")
-                     .append("<td>").append(escaparHtml(a.getProveedor())).append("</td>")
+                     .append("<td>").append(PlantillaHtml.escapar(a.getCodigo())).append("</td>")
+                     .append("<td><strong>").append(PlantillaHtml.escapar(a.getNombre())).append("</strong></td>")
+                     .append("<td>").append(PlantillaHtml.escapar(a.getCategoria())).append("</td>")
+                     .append("<td>").append(PlantillaHtml.escapar(a.getUnidadMedida())).append("</td>")
+                     .append("<td>").append(PlantillaHtml.escapar(a.getProveedor())).append("</td>")
                      .append("<td class=\"num\">$").append(String.format("%.2f", a.getPrecio())).append("</td>")
                      .append("<td class=\"num\">").append(a.getStockDisponible()).append("</td>")
                      .append("<td><span class=\"badge ")
@@ -67,37 +67,9 @@ public class TipoAlimentoSalida {
             Files.writeString(salida, htmlFinal, StandardCharsets.UTF_8);
             System.out.println("HTML generado en: " + salida.toAbsolutePath());
 
-            abrirEnNavegador(salida);
+            PlantillaHtml.abrirEnNavegador(salida);
         } catch (Exception e) {
             throw new RuntimeException("Error al generar el HTML desde la plantilla", e);
-        }
-    }
-
-    private String escaparHtml(String valor) {
-        if (valor == null) {
-            return "";
-        }
-        return valor
-                .replace("&", "&amp;")
-                .replace("<", "&lt;")
-                .replace(">", "&gt;")
-                .replace("\"", "&quot;");
-    }
-
-    private void abrirEnNavegador(Path archivo) {
-        Path rutaAbsoluta = archivo.toAbsolutePath();
-        try {
-            if (Desktop.isDesktopSupported() && Desktop.getDesktop().isSupported(Desktop.Action.BROWSE)) {
-                Desktop.getDesktop().browse(rutaAbsoluta.toUri());
-                return;
-            }
-        } catch (Exception ignored) {
-        }
-
-        try {
-            new ProcessBuilder("cmd", "/c", "start", "", rutaAbsoluta.toString()).start();
-        } catch (Exception e) {
-            System.out.println("No se pudo abrir automáticamente: " + e.getMessage());
         }
     }
 }

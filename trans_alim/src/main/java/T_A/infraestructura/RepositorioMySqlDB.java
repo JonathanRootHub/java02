@@ -1,5 +1,6 @@
 package T_A.infraestructura;
 
+import java.util.*;
 import java.sql.*;
 import java.util.*;
 
@@ -60,6 +61,47 @@ public class RepositorioMySqlDB<T> {
         String sql = "SELECT " + columnas + " FROM " + tabla + " WHERE " + colCodigo + " = ?";
         List<T> res = consultar(sql, ps -> ps.setString(1, codigo));
         return res.isEmpty() ? null : res.get(0);
+    }
+
+    // Los valores llegan en el mismo orden que las columnas (el código es el primero)
+    public void guardar(List<Object> valores) throws SQLException {
+        String marcas = String.join(",", Collections.nCopies(valores.size(), "?"));
+        ejecutar("INSERT INTO " + tabla + " (" + columnas + ") VALUES (" + marcas + ")", valores);
+    }
+
+    public void actualizar(List<Object> valores) throws SQLException {
+        String[] cols = columnas.split(",\\s*");
+        String cambios = String.join("=?, ", Arrays.copyOfRange(cols, 1, cols.length)) + "=?";
+        List<Object> datos = new ArrayList<>(valores.subList(1, valores.size()));
+        datos.add(valores.get(0));
+        ejecutar("UPDATE " + tabla + " SET " + cambios + " WHERE " + colCodigo + " = ?", datos);
+    }
+
+    public void borrar(String codigo) throws SQLException {
+        ejecutar("DELETE FROM " + tabla + " WHERE " + colCodigo + " = ?", List.of(codigo));
+    }
+
+    /** Valores de un registro tal como están en la base, o null si no existe. */
+    public List<String> buscar(String codigo) throws SQLException {
+        String sql = "SELECT " + columnas + " FROM " + tabla + " WHERE " + colCodigo + " = ?";
+        try (Connection conn = DriverManager.getConnection(url, user, pass);
+             PreparedStatement ps = conn.prepareStatement(sql)) {
+            ps.setString(1, codigo);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (!rs.next()) return null;
+                List<String> fila = new ArrayList<>();
+                for (int i = 1; i <= rs.getMetaData().getColumnCount(); i++) fila.add(rs.getString(i));
+                return fila;
+            }
+        }
+    }
+
+    private void ejecutar(String sql, List<?> datos) throws SQLException {
+        try (Connection conn = DriverManager.getConnection(url, user, pass);
+             PreparedStatement ps = conn.prepareStatement(sql)) {
+            for (int i = 0; i < datos.size(); i++) ps.setObject(i + 1, datos.get(i));
+            if (ps.executeUpdate() == 0) throw new SQLException("No existe ese código.");
+        }
     }
 
     private List<T> consultar(String sql, ParamBinder binder) {

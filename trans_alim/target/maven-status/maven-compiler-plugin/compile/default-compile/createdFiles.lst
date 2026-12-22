@@ -9,7 +9,6 @@ T_A\presentacion\TransporteSalida.class
 T_A\infraestructura\LocalRepositorioTXT.class
 T_A\presentacion\LocalSalida.class
 T_A\presentacion\ConductorConsola.class
-T_A\presentacion\FormularioEntidades$OnGrabar.class
 T_A\aplicacion\RegistroEntidades$Item.class
 T_A\infraestructura\SupervisorLogisticaRepositorio.class
 T_A\presentacion\TipoAlimentoSalida.class
@@ -27,12 +26,14 @@ T_A\presentacion\TipoAlimentoTabla.class
 T_A\presentacion\TipoAlimentoVentana.class
 T_A\presentacion\EnvioSalida.class
 T_A\presentacion\ClienteConsola.class
+T_A\presentacion\FormularioEntidades$Accion.class
 T_A\presentacion\PlantillaHtml.class
 T_A\aplicacion\ConductorRepositorioFactory.class
 T_A\aplicacion\EnvioRepositorioFactory.class
 T_A\aplicacion\TransporteRepositorioFactory.class
 T_A\dominio\Cliente.class
 T_A\infraestructura\ClienteRepositorio.class
+T_A\presentacion\TipoAlimentoTabla$2.class
 T_A\infraestructura\ConductorRepositorioTXT.class
 T_A\infraestructura\RepositorioMySqlDB.class
 T_A\infraestructura\ConductorRepositorio.class
@@ -54,6 +55,7 @@ T_A\presentacion\ConductorSalida.class
 T_A\dominio\Configuracion.class
 T_A\presentacion\SupervisorLogisticaSalida.class
 T_A\infraestructura\TransporteRepositorio.class
+T_A\presentacion\FormularioEntidades$Acciones.class
 T_A\dominio\SupervisorLogistica.class
 T_A\infraestructura\RepositorioMySqlDB$RowMapper.class
 T_A\presentacion\ClienteSalida.class

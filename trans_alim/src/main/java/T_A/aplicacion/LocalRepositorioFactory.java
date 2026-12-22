@@ -26,6 +26,6 @@ public class LocalRepositorioFactory {
                     .local()
                     .getAll();
         }
-        return get(tipo, cfg.getNombreArchivo()).getAll();
+        return get(tipo, ConfiguracionFactory.RUTA_BASE + cfg.getNombreArchivo()).getAll();
     }
 }

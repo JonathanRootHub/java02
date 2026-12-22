@@ -18,8 +18,8 @@ public class TipoAlimentoRepositorioFactory {
 
         String tipo = config.getTipoEntrada().trim().toUpperCase();
         return switch (tipo) {
-            case "TXT" -> new TipoAlimentoRepositorioTXT(config.getNombreArchivo());
-            case "JSON" -> new TipoAlimentoRepositorioJSON(config.getNombreArchivo());
+            case "TXT" -> new TipoAlimentoRepositorioTXT(ConfiguracionFactory.RUTA_BASE + config.getNombreArchivo());
+            case "JSON" -> new TipoAlimentoRepositorioJSON(ConfiguracionFactory.RUTA_BASE + config.getNombreArchivo());
             case "BD", "DB", "MYSQL" -> new TipoAlimentoDB(
                     config.getDB_Database(),
                     config.getDB_User(),
@@ -29,15 +29,6 @@ public class TipoAlimentoRepositorioFactory {
         };
     }
     public static List<TipoAlimento> cargar(Configuracion cfg) {
-        if (cfg == null || cfg.getTipoEntrada() == null) {
-            throw new IllegalArgumentException("Configuración o tipoEntrada inválido.");
-        }
-        String tipo = cfg.getTipoEntrada().trim().toUpperCase();
-        if ("DB".equals(tipo) || "MYSQL".equals(tipo) || "BD".equals(tipo)) {
-            return new RepositorioDB(cfg.getDB_Database(), cfg.getDB_User(), cfg.getDB_Password())
-                    .tipoAlimento()
-                    .getAll();
-        }
         return get(cfg).getAll();
     }
 }

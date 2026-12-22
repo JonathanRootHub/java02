@@ -58,7 +58,7 @@ public final class RepositorioDB {
     }
 
 public RepositorioMySqlDB<Cliente> cliente() {
-    return repo("Cliente",
+    return repo("cliente",
             "codigo, razonSocial, ruc, tipoCliente, telefono, correo, ciudad, activo",
             rs -> new Cliente(
                     rs.getString("codigo"),
@@ -72,7 +72,7 @@ public RepositorioMySqlDB<Cliente> cliente() {
 }
 
  public RepositorioMySqlDB<Local> local() {
-    return repo("Local",
+    return repo("local",
             "codigo, nombre, tipo, direccion, ciudad, horarioAtencion, capacidadKg, tieneCamaraFria",
             rs -> new Local(
                     rs.getString("codigo"),
@@ -87,7 +87,7 @@ public RepositorioMySqlDB<Cliente> cliente() {
 
     public RepositorioMySqlDB<Transporte> transporte() {
         return repo("transporte",
-                "codigo, placa, marca, modelo, tipovehiculo, capacidadkg, tienefrio, estado",
+                "codigo, placa, marca, modelo, tipovehiculo, capacidadkg, estado, tienefrio",
                 rs -> new Transporte(
                         rs.getString("codigo"),
                         rs.getString("placa"),
@@ -100,10 +100,9 @@ public RepositorioMySqlDB<Cliente> cliente() {
     }
 
 public RepositorioMySqlDB<Envio> envio() {
-    return repo("Envio",
-            "codigo, fecha, codigoCliente, codigoConductor, codigoSupervisor, "
-            + "codigoTransporte, codigoTipoAlimento, codigoLocalOrigen, "
-            + "codigoLocalDestino, cantidadKg, estado",
+    return repo("envio",
+            "codigo, fecha, codigocliente, codigoalimento, cantidadkg, codigoorigen, "
+            + "codigodestino, codigoconductor, codigosupervisor, codigotransporte, estado",
             rs -> new Envio(
                     rs.getString("codigo"),
                     rs.getString("fecha"),
@@ -111,11 +110,12 @@ public RepositorioMySqlDB<Envio> envio() {
                     rs.getString("codigoConductor"),
                     rs.getString("codigoSupervisor"),
                     rs.getString("codigoTransporte"),
-                    rs.getString("codigoTipoAlimento"),
-                    rs.getString("codigoLocalOrigen"),
-                    rs.getString("codigoLocalDestino"),
+                    rs.getString("codigoalimento"),
+                    rs.getString("codigoorigen"),
+                    rs.getString("codigodestino"),
                     rs.getDouble("cantidadKg"),
                     rs.getString("estado")));
+
 }
     private <T> RepositorioMySqlDB<T> repo(String tabla, String cols,
                                           RepositorioMySqlDB.RowMapper<T> mapper) {
