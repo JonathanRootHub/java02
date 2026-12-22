@@ -1,61 +1,79 @@
 [
   {
     "entidad": "TipoAlimento",
-    "tipoEntrada": "JSON",
-    "nombreArchivo": "src/main/java/T_A/datos/datos.json",
+    "tipoEntrada": "DB",
+    "nombreArchivo": "datos/datos.json",
     "tipoSalida": "Ventana",
     "nombreArchivoHTML": "resultados/alimentos.html",
     "nombrePlantillaHTML": "recursos/plantilla.html",
-    "DB_Database":"mysql:driver:trans_alimbd",
+    "DB_Database":"trans_alimbd",
     "DB_User":"admin",
     "DB_Password":"admin"
   },
   {
     "entidad": "SupervisorLogistica",
-    "tipoArchivo": "JSON",
+    "tipoEntrada": "JSON",
     "nombreArchivo": "datos/datos_supervisores.json",
     "tipoSalida": "HTML",
     "nombreArchivoHTML": "resultados/supervisores.html",
-    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html",
+    "DB_Database":"trans_alimbd",
+    "DB_User":"admin",
+    "DB_Password":"admin"
   },
   {
     "entidad": "Conductor",
-    "tipoArchivo": "JSON",
+    "tipoEntrada": "JSON",
     "nombreArchivo": "datos/datos_conductores.json",
     "tipoSalida": "HTML",
     "nombreArchivoHTML": "resultados/conductores.html",
-    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html",
+    "DB_Database":"trans_alimbd",
+    "DB_User":"admin",
+    "DB_Password":"admin"
   },
   {
     "entidad": "Cliente",
-    "tipoArchivo": "JSON",
+    "tipoEntrada": "DB",
     "nombreArchivo": "datos/datos_clientes.json",
-    "tipoSalida": "Ambos",
+    "tipoSalida": "AMBOS",
     "nombreArchivoHTML": "resultados/clientes.html",
-    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html",
+    "DB_Database":"trans_alimbd",
+    "DB_User":"admin",
+    "DB_Password":"admin"
   },
   {
     "entidad": "Local",
-    "tipoArchivo": "JSON",
+    "tipoEntrada": "DB",
     "nombreArchivo": "datos/datos_locales.json",
     "tipoSalida": "Ventana",
     "nombreArchivoHTML": "resultados/locales.html",
-    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html",
+    "DB_Database":"trans_alimbd",
+    "DB_User":"admin",
+    "DB_Password":"admin"
   },
   {
     "entidad": "Transporte",
-    "tipoArchivo": "JSON",
+    "tipoEntrada": "JSON",
     "nombreArchivo": "datos/datos_transportes.json",
     "tipoSalida": "Ventana",
     "nombreArchivoHTML": "resultados/transportes.html",
-    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html",
+    "DB_Database":"trans_alimbd",
+    "DB_User":"admin",
+    "DB_Password":"admin"
   },
   {
     "entidad": "Envio",
-    "tipoArchivo": "JSON",
+    "tipoEntrada": "JSON",
     "nombreArchivo": "datos/datos_envios.json",
     "tipoSalida": "HTML",
     "nombreArchivoHTML": "resultados/envios.html",
-    "nombrePlantillaHTML": "recursos/plantilla_generica.html"
+    "nombrePlantillaHTML": "recursos/plantilla_generica.html",
+    "DB_Database":"trans_alimbd",
+    "DB_User":"admin",
+    "DB_Password":"admin"
   }
 ]

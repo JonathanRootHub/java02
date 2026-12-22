@@ -23,6 +23,7 @@ T_A\presentacion\LocalConsola.class
 T_A\App.class
 T_A\infraestructura\TipoAlimentoRepositorio.class
 T_A\infraestructura\ConductorRepositorioJSON.class
+T_A\pruebaDB.class
 T_A\presentacion\TipoAlimentoTabla.class
 T_A\presentacion\TipoAlimentoVentana.class
 T_A\presentacion\EnvioSalida.class
@@ -34,8 +35,10 @@ T_A\aplicacion\TransporteRepositorioFactory.class
 T_A\dominio\Cliente.class
 T_A\infraestructura\ClienteRepositorio.class
 T_A\infraestructura\ConductorRepositorioTXT.class
+T_A\infraestructura\RepositorioMySqlDB.class
 T_A\infraestructura\ConductorRepositorio.class
 T_A\aplicacion\ClienteRepositorioFactory.class
+T_A\infraestructura\RepositorioDB.class
 T_A\aplicacion\EnvioDetalle.class
 T_A\aplicacion\EnvioDetalleFactory.class
 T_A\infraestructura\SupervisorLogisticaRepositorioJSON.class
@@ -43,6 +46,7 @@ T_A\presentacion\TipoAlimentoFormulario.class
 T_A\presentacion\TipoAlimentoConsola.class
 T_A\presentacion\TipoAlimentoTabla$1.class
 T_A\dominio\Local.class
+T_A\infraestructura\RepositorioMySqlDB$ParamBinder.class
 T_A\infraestructura\TransporteRepositorioTXT.class
 T_A\aplicacion\RegistroEntidades.class
 T_A\presentacion\TransporteConsola.class
@@ -52,6 +56,7 @@ T_A\dominio\Configuracion.class
 T_A\presentacion\SupervisorLogisticaSalida.class
 T_A\infraestructura\TransporteRepositorio.class
 T_A\dominio\SupervisorLogistica.class
+T_A\infraestructura\RepositorioMySqlDB$RowMapper.class
 T_A\presentacion\ClienteSalida.class
 T_A\dominio\Transporte.class
 T_A\presentacion\EnvioConsola.class
