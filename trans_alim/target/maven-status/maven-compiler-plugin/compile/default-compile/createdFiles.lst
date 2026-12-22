@@ -23,7 +23,6 @@ T_A\presentacion\LocalConsola.class
 T_A\App.class
 T_A\infraestructura\TipoAlimentoRepositorio.class
 T_A\infraestructura\ConductorRepositorioJSON.class
-T_A\pruebaDB.class
 T_A\presentacion\TipoAlimentoTabla.class
 T_A\presentacion\TipoAlimentoVentana.class
 T_A\presentacion\EnvioSalida.class

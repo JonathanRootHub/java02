@@ -63,7 +63,7 @@ public class RepositorioMySqlDB<T> {
     }
 
     private List<T> consultar(String sql, ParamBinder binder) {
-        List<T> lista = new ArrayList<>();
+        List<T> lista = new	 ArrayList<>();
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
             try (Connection conn = DriverManager.getConnection(url, user, pass);
@@ -76,7 +76,7 @@ public class RepositorioMySqlDB<T> {
                 }
             }
         } catch (Exception e) {
-            throw new RuntimeException("Error consultando " + tabla, e);
+            throw new RuntimeException("Error consultando " + tabla + " | SQL: " + sql, e);
         }
         return lista;
     }
